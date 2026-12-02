@@ -36,6 +36,9 @@ and this project adheres to
 - The style sets a target of 25 words for any sentence and permits 35 where a
   split would separate a condition or a cause from its result. The package
   leaves the rule unchecked, so the prose of a project passes as before.
+- The rule **No design rationale** keeps a connective that states how one
+  current behaviour follows from another. The package leaves the rule unchecked,
+  so the prose of a project passes as before.
 
 ### Fixed
 

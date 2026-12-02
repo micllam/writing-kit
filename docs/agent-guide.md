@@ -18,9 +18,10 @@ package reports the other rules on each edit with a link to the style.
 - **No design rationale.** In a docstring, a comment, a README or a book, do not
   argue for a design choice, describe a rejected alternative or narrate the
   mechanism. Keep a sentence that states what a public API is for or when to use
-  it. Keep the reason that goes with an instruction to the reader. Do not list
-  call sites in a comment, and treat a comment longer than its code as a signal
-  to move or delete the explanation.
+  it. Keep the reason that goes with an instruction to the reader, and a
+  connective that states how one current behaviour follows from another. Do not
+  list call sites in a comment, and treat a comment longer than its code as a
+  signal to move or delete the explanation.
 - **Current behaviour.** Write current behaviour. Do not write historical
   narrative or negative space (what a record no longer includes).
 - **Cross-references.** Cross-reference only when the reader needs the link. A
