@@ -31,10 +31,6 @@ agent guide, which the package does not check. Check the three longest new
 sentences against the length limits, and check that each new comment is
 justified line by line.
 
-For a commit message, test each sentence of the body. A sentence stays when it
-states a reason that no line added by the diff states, an alternative that was
-rejected or a consequence that the diff does not show. The added lines include
-those of a CHANGELOG entry, a doc comment and a book page. Delete a sentence
-that fails all three, and omit a body whose every sentence fails: the subject
-alone is a complete message. Report the result for each sentence with the
+For a commit message, test each sentence of the body against the rule "Body
+content" of the agent guide. Report the result for each sentence with the
 suggested message.

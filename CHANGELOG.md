@@ -27,6 +27,9 @@ and this project adheres to
   columns only when its link, code span or URL does not fit on a line of its
   own. A line that passed with a URL or a span of 42 columns or more must wrap
   at 80 columns.
+- The style limits a commit body to a short paragraph without rejected
+  alternatives. The agent guide states the rule, and the package leaves it
+  unchecked, so the prose of a project passes as before.
 
 ### Fixed
 

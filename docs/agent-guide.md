@@ -17,11 +17,10 @@ package reports the other rules on each edit with a link to the style.
   absent from the list is not permitted by its absence.
 - **No design rationale.** In a docstring, a comment, a README or a book, do not
   argue for a design choice, describe a rejected alternative or narrate the
-  mechanism. Put that rationale in the commit message or in a decision record.
-  Keep a sentence that states what a public API is for or when to use it. Keep
-  the reason that goes with an instruction to the reader. Do not list call sites
-  in a comment, and treat a comment longer than its code as a signal to move or
-  delete the explanation.
+  mechanism. Keep a sentence that states what a public API is for or when to use
+  it. Keep the reason that goes with an instruction to the reader. Do not list
+  call sites in a comment, and treat a comment longer than its code as a signal
+  to move or delete the explanation.
 - **Current behaviour.** Write current behaviour. Do not write historical
   narrative or negative space (what a record no longer includes).
 - **Cross-references.** Cross-reference only when the reader needs the link. A
@@ -55,12 +54,10 @@ package reports the other rules on each edit with a link to the style.
 - **Subject style.** Write the subject in the repository's style. Without an
   established style, write the subject as `area: summary` in the imperative, in
   lower case after the prefix. Keep it under 50 characters where possible.
-- **Body content.** In the body, state only what the diff does not show: the
-  reason, a rejected alternative or a non-obvious consequence. Start a rejected
-  alternative with "Rejected:" and identify the design ("Rejected: KV keys for
-  the records. A staged write would have become visible only at settlement"). Do
-  not describe how the new code works or narrate the work that led to the
-  change.
+- **Body content.** Write a body only for a reason that the subject and the
+  diff, including any code comments and CHANGELOG entries, do not show. Keep it
+  to a short paragraph, and do not describe the code, narrate the work or list
+  designs that the change did not take.
 
 ## Sentences
 
