@@ -33,6 +33,9 @@ and this project adheres to
 - The style states the rule **Condition first** for procedural text alone, and
   the agent guide is shorter by a sentence. The package leaves the rule
   unchecked, so the prose of a project passes as before.
+- The style sets a target of 25 words for any sentence and permits 35 where a
+  split would separate a condition or a cause from its result. The package
+  leaves the rule unchecked, so the prose of a project passes as before.
 
 ### Fixed
 

@@ -61,9 +61,10 @@ package reports the other rules on each edit with a link to the style.
 
 ## Sentences
 
-- **Sentence length.** Write at most 25 words in a sentence of descriptive prose
-  and 20 in procedural prose. Count an identifier or a backticked name as one
-  word.
+- **Sentence length.** Aim for at most 25 words in a sentence, and split a
+  longer sentence where it changes topic. Keep a longer sentence, up to 35
+  words, when a split would separate a condition or a cause from its result.
+  Count an identifier or a backticked name as one word.
 - **Paragraph length.** Write at most six sentences in a paragraph and one topic
   per paragraph, with two to four sentences in a book or a README. Split a
   longer paragraph at its topic change.
