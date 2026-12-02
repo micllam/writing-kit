@@ -149,7 +149,7 @@ that the package does not check.
 ## Punctuation, spelling and formatting
 
 - **No em-dashes and no semicolons.** Do not use em-dashes or semicolons. Use a
-  colon, a comma, parentheses or two sentences.
+  colon, a comma, parentheses, ", so" before a result, or two sentences.
 - **No serial comma.** Do not use a serial comma, in "and" lists and "or" lists
   alike: "A, B and C", "X, Y or Z". Keep a comma that joins two independent
   clauses and the comma in a two-item construction. The only exception is a list
