@@ -45,6 +45,9 @@ and this project adheres to
 - `Micllam.WrapMarkdown` and `Micllam.WrapComments` count a quote after a code
   span or a link as part of the first word of the next line, so a line without
   room for that word passes. The prose of a project stays as it is.
+- `Micllam.SerialComma` reports a list whose second-to-last item has at most
+  three words, so two clauses joined after a comma pass. A list with a longer
+  item passes too, and the prose of a project stays as it is.
 
 ## [0.5.0] - 2026-10-30
 
