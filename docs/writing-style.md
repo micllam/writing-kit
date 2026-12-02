@@ -120,8 +120,7 @@ that the package does not check.
 - **No "ing" clause after a comma.** Do not write an "-ing" clause after a comma
   (", leaving a key that looks untouched"). Write a sentence with a subject.
 - **Condition first.** In procedural text, put a condition before the
-  instruction it applies to, with a comma. In descriptive prose, put the
-  condition where the emphasis belongs.
+  instruction it applies to, with a comma.
 - **Complete grammar.** Write complete grammar without contractions.
 - **No pronoun for a type.** Do not use a pronoun to stand for a type, a value
   or a record ("every builder takes one", "the field is one", "compares with

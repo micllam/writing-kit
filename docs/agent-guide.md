@@ -96,8 +96,7 @@ package reports the other rules on each edit with a link to the style.
   from overwriting each other"). Write a longer description of that design in
   the present tense.
 - **Condition first.** In procedural text, put a condition before the
-  instruction it applies to, with a comma. In descriptive prose, put the
-  condition where the emphasis belongs.
+  instruction it applies to, with a comma.
 
 ## Punctuation, spelling and formatting
 

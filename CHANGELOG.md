@@ -30,6 +30,9 @@ and this project adheres to
 - The style limits a commit body to a short paragraph without rejected
   alternatives. The agent guide states the rule, and the package leaves it
   unchecked, so the prose of a project passes as before.
+- The style states the rule **Condition first** for procedural text alone, and
+  the agent guide is shorter by a sentence. The package leaves the rule
+  unchecked, so the prose of a project passes as before.
 
 ### Fixed
 
