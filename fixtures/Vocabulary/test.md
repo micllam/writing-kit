@@ -188,7 +188,7 @@ The run pins the definition hash.
 
 The memo prefix that both runtimes pin, and the run, share one store.
 
-The commit pins everything at once.
+The commit pins every file.
 
 The manifest lists a pinned dependency.
 
@@ -265,3 +265,7 @@ The command writes to the store once per run.
 The worker writes within the prefix.
 
 The key is within the prefix.
+
+The worker dead-letters the job at once.
+
+The worker dead-letters the job immediately.

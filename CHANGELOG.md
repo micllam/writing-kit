@@ -43,6 +43,8 @@ and this project adheres to
   reserves "missing" for something that is expected or required. Write "does not
   exist" or "does not have" for a key or a record that need not exist, in place
   of "absent" or "missing".
+- `Micllam.Vocabulary` reports `at once`. Write "immediately" or
+  "simultaneously" in its place, or state the event or the time.
 
 ### Fixed
 
