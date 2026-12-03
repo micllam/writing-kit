@@ -271,7 +271,9 @@ Avoid, and write instead:
   standard sense and stays
 - takes it, takes them (of a method and its parameter): state the parameter, as
   in "the key order of a `kv_scan` listing"
-- lack, lacks (of a value, a field or a record): is missing, does not have
+- lack, lacks (of a value, a field or a record): does not have
+- absent, missing (of a key, a record or a field that need not exist): does not
+  exist, does not have
 - budget (of time, a count or a resource): time limit, limit, or state the
   quantity. An error budget is the standard sense and stays
 - honour, honours, honoured (of a request, a setting or a contract): state the

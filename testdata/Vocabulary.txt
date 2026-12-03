@@ -84,7 +84,7 @@ test.md:189:36:Micllam.Vocabulary:'records, fixed at, or state the field' for 'p
 test.md:191:12:Micllam.Vocabulary:'records, fixed at, or state the field' for 'pins'
 test.md:197:42:Micllam.Vocabulary:'state the parameter, as in "the key order of a `kv_scan` listing"' for 'takes it'
 test.md:200:51:Micllam.Vocabulary:'state the parameter, as in "the key order of a `kv_scan` listing"' for 'takes it'
-test.md:206:15:Micllam.Vocabulary:'is missing, does not have' for 'lacks'
+test.md:206:15:Micllam.Vocabulary:'does not have' for 'lacks'
 test.md:210:19:Micllam.Vocabulary:'time limit, limit, or state the quantity' for 'budget'
 test.md:214:22:Micllam.Vocabulary:'state the literal effect' for 'honour'
 test.md:218:10:Micllam.Vocabulary:'establishes, records, or state the observation' for 'proves'

@@ -205,7 +205,7 @@ The worker takes it as an argument.
 
 A failed call lacks a result.
 
-The result of a failed call is missing, and the entry does not have a record.
+A failed call does not have a result.
 
 The attempt has a budget of 25 minutes.
 

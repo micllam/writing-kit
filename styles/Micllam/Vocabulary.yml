@@ -55,7 +55,7 @@ swap:
   'verdicts?': 'outcome, result, failure, or state what was decided'
   '(pin(s|ning)?|pinned (hash|definition|version))': 'records, fixed at, or state the field'
   '(?<=\*\s)takes (it|them)': 'state the parameter, as in "the key order of a `kv_scan` listing"'
-  'lack(s|ed|ing)?': 'is missing, does not have'
+  'lack(s|ed|ing)?': 'does not have'
   '(?<!error )budget(s|ed|ing)?': 'time limit, limit, or state the quantity'
   'honou?r(s|ed|ing)?': 'state the literal effect'
   'stamp(s|ed|ing)?': 'is recorded at, is dated, sets, writes'

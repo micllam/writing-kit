@@ -39,6 +39,10 @@ and this project adheres to
 - The rule **No design rationale** keeps a connective that states how one
   current behaviour follows from another. The package leaves the rule unchecked,
   so the prose of a project passes as before.
+- `Micllam.Vocabulary` offers "does not have" alone for `lack`, and the style
+  reserves "missing" for something that is expected or required. Write "does not
+  exist" or "does not have" for a key or a record that need not exist, in place
+  of "absent" or "missing".
 
 ### Fixed
 

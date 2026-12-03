@@ -129,6 +129,8 @@ Avoid, and write instead:
   or identify the operation or what is avoided
 - one (as an article, where the count is not the point): a, an, as in "the step
   job of a run". A count stays: "one step job per run"
+- absent, missing (of a key, a record or a field that need not exist): does not
+  exist, does not have
 - floor: lower bound. envelope: range, profile
 - collapse (of a metric): fall
 - just, glue: delete outright
